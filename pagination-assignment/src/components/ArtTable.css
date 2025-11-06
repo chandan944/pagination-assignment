@@ -1,0 +1,294 @@
+
+.art-table-wrapper {
+  padding: 24px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  color: #2c3e50;
+}
+
+
+.table-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.table-card:hover {
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.toolbar-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.toolbar-right {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.table-title {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: -0.5px;
+}
+
+.table-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+}
+
+.selection-count {
+  font-weight: 600;
+  margin-left: 8px;
+  padding: 2px 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  color: #ffd700;
+}
+
+/* Button Enhancements */
+.clear-btn {
+  transition: all 0.3s ease !important;
+}
+
+.clear-btn:hover {
+  transform: translateY(-2px) !important;
+}
+
+/* Table Wrapper */
+.table-wrapper {
+  overflow-x: auto;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+/* DataTable Styling */
+.art-data-table {
+  width: 100%;
+  font-size: 14px;
+}
+
+.art-data-table :deep(.p-datatable-header) {
+  background: #f8f9fb;
+  padding: 16px 24px;
+  border-bottom: 2px solid #e0e7ff;
+}
+
+.art-data-table :deep(.p-datatable-thead > tr > th) {
+  background: #f0f4ff;
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 16px;
+  border: none;
+  border-bottom: 2px solid #e0e7ff;
+}
+
+.art-data-table :deep(.p-datatable-tbody > tr) {
+  transition: all 0.2s ease;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.art-data-table :deep(.p-datatable-tbody > tr:hover) {
+  background-color: #f8f9ff;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+}
+
+.art-data-table :deep(.p-datatable-tbody > tr > td) {
+  padding: 14px 16px;
+  color: #333;
+}
+
+/* Checkbox Cell */
+.checkbox-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+
+.custom-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #667eea;
+  transition: transform 0.2s ease;
+}
+
+.custom-checkbox:hover {
+  transform: scale(1.15);
+}
+
+.custom-checkbox:checked {
+  accent-color: #764ba2;
+}
+
+/* Cell Styles */
+.cell-title {
+  color: #2c3e50;
+  font-weight: 500;
+  display: block;
+  word-break: break-word;
+}
+
+.cell-text {
+  color: #555;
+  display: block;
+}
+
+.cell-center {
+  text-align: center;
+}
+
+.cell-truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 250px;
+}
+
+/* Pagination Container */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 24px;
+  background: #f8f9fb;
+  border-top: 1px solid #e0e7ff;
+}
+
+.pagination-container :deep(.p-paginator) {
+  background: transparent;
+  border: none;
+  padding: 0;
+  gap: 8px;
+}
+
+.pagination-container :deep(.p-paginator-current) {
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.pagination-container :deep(.p-paginator button) {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: white;
+  border: 1px solid #ddd;
+  color: #667eea;
+  transition: all 0.2s ease;
+}
+
+.pagination-container :deep(.p-paginator button:hover) {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+  transform: translateY(-2px);
+}
+
+.pagination-container :deep(.p-paginator button.p-disabled) {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-container :deep(.p-paginator-dropdown) {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 6px 8px;
+  color: #333;
+}
+
+/* Status Bar */
+.status-bar {
+  padding: 12px 24px;
+  background: #f0f4ff;
+  color: #555;
+  font-size: 13px;
+  font-weight: 500;
+  border-top: 1px solid #e0e7ff;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .art-table-wrapper {
+    padding: 12px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .toolbar-left {
+    width: 100%;
+  }
+
+  .toolbar-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .table-title {
+    font-size: 20px;
+  }
+
+  .table-subtitle {
+    font-size: 12px;
+  }
+
+  .table-wrapper {
+    max-height: 400px;
+  }
+
+  .art-data-table :deep(.p-datatable-thead > tr > th),
+  .art-data-table :deep(.p-datatable-tbody > tr > td) {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+
+  .cell-truncate {
+    max-width: 150px;
+  }
+
+  .pagination-container :deep(.p-paginator) {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Loading State */
+.art-data-table :deep(.p-datatable.p-datatable-loading) {
+  opacity: 0.7;
+}
+
+/* Empty State */
+.art-data-table :deep(.p-datatable-emptymessage) {
+  padding: 40px !important;
+  text-align: center;
+  color: #999;
+  font-size: 16px;
+}

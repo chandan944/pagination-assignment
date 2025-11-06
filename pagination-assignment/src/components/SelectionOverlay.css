@@ -1,0 +1,78 @@
+/* Overlay Container */
+.overlay-container {
+  min-width: 200px;
+  background: white;
+  border-radius: 5px;
+}
+
+/* Overlay Content */
+.overlay-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Title */
+.overlay-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Description */
+.overlay-description {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Input Label */
+.input-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Input Number */
+.input-number {
+  width: 100%;
+}
+
+/* Error Message */
+.error-message {
+  padding: 12px;
+  background-color: #fee;
+  border: 1px solid #fcc;
+  border-radius: 4px;
+  color: #c33;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* Info Text */
+.info-text {
+  padding: 12px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Button Group */
+.button-group {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
